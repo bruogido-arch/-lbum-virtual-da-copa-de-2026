@@ -1,0 +1,1 @@
+# -lbum-virtual-da-copa-de-2026
